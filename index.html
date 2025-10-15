@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Target - Premium Landing Page</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap');
+
+        body {
+            font-family: 'Roboto', sans-serif;
+        }
+
+        .hero-image {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+        }
+
+        /* Footer with checkered pattern */
+        .footer-checkered {
+            background-color: #3a3a3a;
+            background-image:
+                repeating-linear-gradient(45deg, transparent, transparent 10px, rgba(0, 0, 0, .05) 10px, rgba(0, 0, 0, .05) 20px),
+                repeating-linear-gradient(-45deg, transparent, transparent 10px, rgba(0, 0, 0, .05) 10px, rgba(0, 0, 0, .05) 20px);
+        }
+
+        .footer-logo-silver {
+            filter: grayscale(100%) brightness(1.5);
+            opacity: 0.8;
+        }
+    </style>
+</head>
+
+<body class="bg-gray-50">
+    <!-- Header -->
+    <header class="bg-white shadow-sm border-b-2 border-gray-200">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center space-x-2">
+                    <img src="assets/logo.png" alt="Target Logo" class="w-10 h-10 object-contain shadow-lg rounded-lg">
+                    <span class="text-2xl font-bold text-red-600">Target</span>
+                    <span class="text-sm text-gray-500 ml-2">Premium landing page template</span>
+                </div>
+                <div class="flex items-center space-x-2">
+                    <span class="text-red-600 font-medium">Call Now!</span>
+                    <span class="text-red-600 font-bold text-lg">1-800-123-456</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="bg-white py-16 border-b-2 border-gray-200">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col lg:flex-row items-center gap-12">
+                <div class="lg:w-1/2">
+                    <h1 class="text-4xl lg:text-5xl font-bold text-gray-800 mb-6 leading-tight">
+                        The perfect way to convert your traffic into sales
+                    </h1>
+                    <p class="text-gray-600 mb-4">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed diam nonummy nibh euismod tincidunt
+                        ut laoreet dolore magna aliquam erat volutpat.
+                    </p>
+                    <p class="text-gray-600 mb-8">
+                        Etiam facilisci non niscorci quis non allo hic erescont. Ongden quames et quidita complum ioc ad
+                        nauseum.
+                    </p>
+                    <div class="flex items-center space-x-4">
+                        <button
+                            class="bg-orange-500 hover:bg-orange-600 text-white font-semibold px-8 py-3 rounded-full transition duration-300">
+                            Purchase now!
+                        </button>
+                        <span class="text-gray-500">or</span>
+                        <button
+                            class="bg-gray-200 hover:bg-gray-300 text-gray-700 font-semibold px-8 py-3 rounded-full transition duration-300">
+                            Take a tour
+                        </button>
+                    </div>
+                </div>
+                <div class="lg:w-1/2">
+                    <div class="relative rounded-lg overflow-hidden shadow-xl">
+                        <img src="assets/photo-1760311174612-4cc057f93e2c.avif" alt="Hero Image"
+                            class="w-full h-auto object-cover">
+
+                        <!-- Previous Button -->
+                        <button
+                            class="absolute left-4 top-1/2 -translate-y-1/2 w-12 h-12 bg-white bg-opacity-80 hover:bg-opacity-100 rounded-full flex items-center justify-center shadow-lg transition duration-300">
+                            <i class="fas fa-chevron-left text-gray-700 text-lg"></i>
+                        </button>
+
+                        <!-- Next Button -->
+                        <button
+                            class="absolute right-4 top-1/2 -translate-y-1/2 w-12 h-12 bg-white bg-opacity-80 hover:bg-opacity-100 rounded-full flex items-center justify-center shadow-lg transition duration-300">
+                            <i class="fas fa-chevron-right text-gray-700 text-lg"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="bg-gray-50 py-16 border-b-2 border-gray-300">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
+                <!-- Feature 1 -->
+                <div class="flex items-start space-x-4">
+                    <div class="flex-shrink-0">
+                        <div class="w-12 h-12 bg-gray-200 rounded flex items-center justify-center">
+                            <i class="fas fa-desktop text-gray-600 text-xl"></i>
+                        </div>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-semibold text-gray-800 mb-2">Quick and easy</h3>
+                        <p class="text-gray-600 text-sm">
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed diam nonummy nibh euismod
+                            tincidunt ut laoreet dolore magna aliquam erat volutpat.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="flex items-start space-x-4">
+                    <div class="flex-shrink-0">
+                        <div class="w-12 h-12 bg-gray-200 rounded flex items-center justify-center">
+                            <i class="fas fa-feather-alt text-gray-600 text-xl"></i>
+                        </div>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-semibold text-gray-800 mb-2">Less risky</h3>
+                        <p class="text-gray-600 text-sm">
+                            Duis autem vel eum iriure dolor in hendrerit in vulputate velit esse molestie consequat, vel
+                            illum dolore eu feugiat nulla facilisis at vero eros et accumsan.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="flex items-start space-x-4">
+                    <div class="flex-shrink-0">
+                        <div class="w-12 h-12 bg-gray-200 rounded flex items-center justify-center">
+                            <i class="fas fa-tachometer-alt text-gray-600 text-xl"></i>
+                        </div>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-semibold text-gray-800 mb-2">Optimized</h3>
+                        <p class="text-gray-600 text-sm">
+                            Etiam facilisci non niscorci quis non allo hic erescont. Ongden quames et quidita complum
+                            ioc ad nauseum. Shoudrus qpttos omnidextrus platibus procis.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Check out the features -->
+            <div class="bg-white rounded-lg shadow-xl p-8">
+                <h2 class="text-2xl font-bold text-gray-800 mb-6">Check out the features</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div>
+                        <p class="text-gray-600 mb-6">
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed diam nonummy nibh euismod
+                            tincidunt ut laoreet dolore magna aliquam erat volutpat. Etiam facilisci non niscorci quis
+                            non allo hic erescont. Ongden quames et quidita complum ioc ad nauseum.
+                        </p>
+                        <p class="text-gray-600">
+                            Shodrus qpttos omnidextrus platibus prosis eu sed mauris congue ac ut facilisi. Swodest
+                            optios convercadum o plancus unum. Patricto trigo est optiv ethos. Maurios velourus non
+                            ensues orat constudo. Ucradene octurses meam, sodium adipitibus.
+                        </p>
+                    </div>
+                    <div class="space-y-3">
+                        <div class="flex items-start space-x-3">
+                            <i class="fas fa-chevron-right text-red-600 text-xs mt-1.5"></i>
+                            <span class="text-red-600 text-sm">Lorem ipsum dolor sit amet</span>
+                        </div>
+                        <div class="flex items-start space-x-3">
+                            <i class="fas fa-chevron-right text-red-600 text-xs mt-1.5"></i>
+                            <span class="text-red-600 text-sm">Consectetur adipiscing elit sed diam</span>
+                        </div>
+                        <div class="flex items-start space-x-3">
+                            <i class="fas fa-chevron-right text-red-600 text-xs mt-1.5"></i>
+                            <span class="text-red-600 text-sm">Nibh euismod tincidunt ut</span>
+                        </div>
+                        <div class="flex items-start space-x-3">
+                            <i class="fas fa-chevron-right text-red-600 text-xs mt-1.5"></i>
+                            <span class="text-red-600 text-sm">Laoreet dolore magna aliquam erat</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Screenshots Section -->
+    <section class="bg-white py-16 border-b-2 border-gray-200">
+        <div class="container mx-auto px-6">
+            <h2 class="text-2xl font-bold text-gray-800 mb-8">The screenshots</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="rounded-lg overflow-hidden shadow-md hover:shadow-xl transition duration-300">
+                    <img src="assets/photo-1760311174612-4cc057f93e2c.avif" alt="Screenshot 1"
+                        class="w-full h-48 object-cover">
+                </div>
+                <div class="rounded-lg overflow-hidden shadow-md hover:shadow-xl transition duration-300">
+                    <img src="assets/photo-1760311174612-4cc057f93e2c.avif" alt="Screenshot 2"
+                        class="w-full h-48 object-cover">
+                </div>
+                <div class="rounded-lg overflow-hidden shadow-md hover:shadow-xl transition duration-300">
+                    <img src="assets/photo-1760311174612-4cc057f93e2c.avif" alt="Screenshot 3"
+                        class="w-full h-48 object-cover">
+                </div>
+                <div class="rounded-lg overflow-hidden shadow-md hover:shadow-xl transition duration-300">
+                    <img src="assets/photo-1760311174612-4cc057f93e2c.avif" alt="Screenshot 4"
+                        class="w-full h-48 object-cover">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonial Section -->
+    <section class="bg-gray-50 py-16 border-b-2 border-gray-300">
+        <div class="container mx-auto px-6">
+            <h2 class="text-2xl font-bold text-gray-800 mb-8">See what our customers are saying...</h2>
+            <div class="bg-white rounded-lg shadow-xl p-8 max-w-4xl mx-auto">
+                <p class="text-gray-700 italic text-lg mb-6 text-center">
+                    "Li Europan lingues es membres del sam familie. Lor separat existentie es un myth. Por scientie,
+                    musica, sport etc, li tot Europa usa li sam vocabularium."
+                </p>
+                <div class="text-center">
+                    <p class="text-gray-600 font-medium">Marc Typen, <span class="text-gray-400">Microsoft</span></p>
+                </div>
+            </div>
+            <div class="flex justify-center items-center space-x-4 mt-12">
+                <button
+                    class="bg-orange-500 hover:bg-orange-600 text-white font-semibold px-8 py-3 rounded-full transition duration-300">
+                    Purchase now!
+                </button>
+                <span class="text-gray-500">or</span>
+                <button
+                    class="bg-gray-200 hover:bg-gray-300 text-gray-700 font-semibold px-8 py-3 rounded-full transition duration-300">
+                    Take a tour
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-checkered text-gray-300 py-12">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <!-- Payment Method -->
+                <div>
+                    <h3 class="text-base font-semibold mb-4 text-white">Payment method</h3>
+                    <p class="text-gray-400 text-xs mb-4 leading-relaxed">
+                        Mil quando lingues coalese, li grammatica del resultant lingue es plu simplic e regulari quam ti
+                        del coalescent lingues. Li nov lingua franca va esser plu simplic e regulari quam li existent
+                        European.
+                    </p>
+                    <div class="flex space-x-2">
+                        <div class="w-12 h-8 bg-white rounded flex items-center justify-center shadow">
+                            <i class="fab fa-cc-mastercard text-orange-500 text-lg"></i>
+                        </div>
+                        <div class="w-12 h-8 bg-white rounded flex items-center justify-center shadow">
+                            <i class="fab fa-cc-visa text-blue-700 text-lg"></i>
+                        </div>
+                        <div class="w-12 h-8 bg-white rounded flex items-center justify-center shadow">
+                            <i class="fab fa-cc-paypal text-blue-600 text-lg"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Get in touch -->
+                <div>
+                    <h3 class="text-base font-semibold mb-4 text-white">Get in touch</h3>
+                    <div class="space-y-1 text-xs text-gray-400">
+                        <p>123 Main Street #3</p>
+                        <p>San Francisco, CA, 94101</p>
+                        <p>Phone: (866) 123-4567</p>
+                        <p>FAX: (866) 123-0000</p>
+                        <p>Email: webdesign@shegy.pl</p>
+                    </div>
+                </div>
+
+                <!-- Design details -->
+                <div>
+                    <h3 class="text-base font-semibold mb-4 text-white">Design details</h3>
+                    <p class="text-gray-400 text-xs leading-relaxed">
+                        Lorem ipsum dolor sit amet, consectetuer adipis-cing elit. Etiam faucibus nonummy nibh euismod
+                        tincidunt ut laoreet dolore magna aliquam.
+                    </p>
+                </div>
+
+                <!-- Logo -->
+                <div class="flex flex-col items-end">
+                    <div class="flex items-center gap-3">
+                        <img src="assets/logo.png" alt="Target Logo"
+                            class="w-11 h-11 object-contain footer-logo-silver">
+                        <span class="text-3xl font-bold text-gray-500">Target</span>
+                    </div>
+                </div>
+            </div>
+            <div
+                class="border-t border-gray-600 mt-8 pt-6 text-xs text-gray-500 bg-black bg-opacity-20 -mx-6 px-6 -mb-12 pb-6 flex justify-between items-center">
+                <div class="text-left">
+                    Copyright © 2011 Target. All rights reserved. Design by <a href="#"
+                        class="text-orange-500 hover:text-orange-400">Shegy</a>.
+                </div>
+                <div class="flex space-x-2">
+                    <a href="#" title="About"
+                        class="w-8 h-8 bg-gray-600 rounded-full flex items-center justify-center hover:bg-gray-500 transition shadow-inner">
+                        <i class="fas fa-info text-xs text-gray-400"></i>
+                    </a>
+                    <a href="#" title="Dribbble"
+                        class="w-8 h-8 bg-gray-600 rounded-full flex items-center justify-center hover:bg-gray-500 transition shadow-inner">
+                        <i class="fab fa-dribbble text-xs text-gray-400"></i>
+                    </a>
+                    <a href="#" title="Twitter"
+                        class="w-8 h-8 bg-gray-600 rounded-full flex items-center justify-center hover:bg-gray-500 transition shadow-inner">
+                        <i class="fab fa-twitter text-xs text-gray-400"></i>
+                    </a>
+                    <a href="#" title="Facebook"
+                        class="w-8 h-8 bg-gray-600 rounded-full flex items-center justify-center hover:bg-gray-500 transition shadow-inner">
+                        <i class="fab fa-facebook-f text-xs text-gray-400"></i>
+                    </a>
+                    <a href="#" title="LinkedIn"
+                        class="w-8 h-8 bg-gray-600 rounded-full flex items-center justify-center hover:bg-gray-500 transition shadow-inner">
+                        <i class="fab fa-linkedin-in text-xs text-gray-400"></i>
+                    </a>
+                    <a href="#" title="YouTube"
+                        class="w-8 h-8 bg-gray-600 rounded-full flex items-center justify-center hover:bg-gray-500 transition shadow-inner">
+                        <i class="fab fa-youtube text-xs text-gray-400"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
